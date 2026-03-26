@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o2fx7005didgbvwiv1xlj",
+  "created_at": "2026-03-26T21:38:14.692693",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle 10,000 concurrent users, including database schema, load balancing, and caching mechanisms.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "How would you architect a real-time analytics system to process 100,000 events per second, considering data ingestion, processing, and storage?",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a microservices-based architecture for a social media platform, including service discovery, communication protocols, and fault tolerance mechanisms.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a content delivery network (CDN) to distribute static assets across multiple geographic regions, minimizing latency and optimizing cache hit ratio.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain the tradeoffs between monolithic, service-oriented, and event-driven architectures, and provide examples of when to use each approach in a software development project.",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

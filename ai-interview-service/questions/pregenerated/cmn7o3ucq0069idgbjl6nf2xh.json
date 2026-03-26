@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o3ucq0069idgbjl6nf2xh",
+  "created_at": "2026-03-26T21:39:18.793151",
+  "position": "Software Developer ",
+  "interview_type": "Technical Interview",
+  "questions": [
+    {
+      "question": "How do you implement a hash table from scratch in a programming language of your choice, and what are the trade-offs between different hashing algorithms?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Write a function to find the middle element of a singly linked list, and explain the time and space complexity of your solution",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe the differences between monolithic architecture and microservices architecture, and when you would choose to use each",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain the concept of asynchronous programming, and provide an example of how you would use it to improve the performance of a web application",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "How do you handle errors and exceptions in a multi-tiered application, and what are some best practices for logging and debugging?",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

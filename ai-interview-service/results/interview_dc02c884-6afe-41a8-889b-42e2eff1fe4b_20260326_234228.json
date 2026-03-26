@@ -1,0 +1,76 @@
+{
+  "session_id": "dc02c884-6afe-41a8-889b-42e2eff1fe4b",
+  "hireverse_interview_id": "cmn7sez47008lidgb706uhrdm",
+  "candidate_info": {
+    "name": "Shashank Srivastava",
+    "email": "shashanksrivastava866@gmail.com",
+    "hireverse_interview_id": "cmn7sez47008lidgb706uhrdm"
+  },
+  "position": "Software Developer ",
+  "start_time": "2026-03-26T23:40:42.872628",
+  "end_time": "2026-03-26T23:42:27.656797",
+  "total_questions": 5,
+  "questions_answered": 5,
+  "detailed_results": [
+    {
+      "question_id": 1,
+      "question": "Describe a situation where you had to explain a technical concept to a non-technical team member. How did you approach the explanation?",
+      "answer": "I won't tell you",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "The candidate's response did not address the question, failing to provide any relevant information or example of explaining a technical concept to a non-technical team member. A suitable answer should have included a specific situation, the approach taken to explain the concept, and any relevant details about the outcome or challenges faced.",
+      "passing_threshold": 50,
+      "timestamp": "2026-03-26T23:41:19.734757"
+    },
+    {
+      "question_id": 2,
+      "question": "Tell me about a time when you had to collaborate with a cross-functional team to resolve a complex technical issue. How did you handle it?",
+      "answer": "and bend over",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "The candidate's response is completely off-topic and does not address the question. It lacks any relevant information, technical details, or examples of collaborating with a cross-functional team to resolve a complex technical issue. A suitable answer should provide a specific scenario, the candidate's role, the challenges faced, and the steps taken to resolve the issue, along with the outcome.",
+      "passing_threshold": 60,
+      "timestamp": "2026-03-26T23:41:33.618694"
+    },
+    {
+      "question_id": 3,
+      "question": "Tell me about a time when you received feedback on your code that you disagreed with. How did you handle the situation and what was the outcome?",
+      "answer": "Thank you.",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "The candidate's response did not address the question at all, providing only a greeting and failing to provide any details or insights into their experience with receiving feedback on their code. A good answer would have included a specific example, their initial reaction, how they handled the situation, and the outcome, demonstrating their ability to receive and act on feedback.",
+      "passing_threshold": 60,
+      "timestamp": "2026-03-26T23:41:44.218909"
+    },
+    {
+      "question_id": 4,
+      "question": "Describe a situation where you identified a technical debt in a project and had to propose a solution to the team. How did you approach the proposal and what was the outcome?",
+      "answer": "Shut up",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "Answer too short or empty. No score awarded.",
+      "passing_threshold": 70,
+      "timestamp": "2026-03-26T23:41:58.281350"
+    },
+    {
+      "question_id": 5,
+      "question": "Can you recall a project where you had to work with a tight deadline and limited resources? How did you prioritize your tasks and manage your time?",
+      "answer": "Okay. Okay.",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "The candidate's response did not demonstrate any understanding of the question, and they failed to provide a relevant example or explanation of how they would handle working with a tight deadline and limited resources. A more effective response would have included a specific project example, a description of the challenges faced, and a clear explanation of how they prioritized tasks and managed their time to meet the deadline.",
+      "passing_threshold": 70,
+      "timestamp": "2026-03-26T23:42:27.656753"
+    }
+  ],
+  "final_results": {
+    "final_score": 0.0,
+    "pass_rate": 0.0,
+    "overall_status": "Needs Improvement",
+    "questions_answered": 5,
+    "questions_passed": 0,
+    "total_questions": 5,
+    "attention_score": 100.0
+  },
+  "status": "completed"
+}

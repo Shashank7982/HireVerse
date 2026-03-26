@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7sf2y0008pidgb8rwl9pr7",
+  "created_at": "2026-03-26T23:40:01.720650",
+  "position": "Software Developer ",
+  "interview_type": "Behavioral Interview",
+  "questions": [
+    {
+      "question": "Tell me about a time when you had to collaborate with a cross-functional team to resolve a complex software issue. How did you handle communication and ensure a successful outcome?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a situation where you had to debug a difficult issue in your code. What steps did you take to identify the problem and what was the resolution?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Can you recall a project where you had to make significant changes to existing codebase. How did you handle the refactoring and what considerations did you keep in mind?",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Tell me about a time when you received feedback or criticism on your code. How did you respond and what changes did you make as a result?",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a situation where you had to balance competing priorities and tight deadlines in a software development project. How did you manage your time and resources to meet the requirements?",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

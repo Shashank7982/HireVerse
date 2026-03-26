@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o4cs5007bidgb4ml8sz75",
+  "created_at": "2026-03-26T21:39:42.812488",
+  "position": "Software Developer ",
+  "interview_type": "Technical Interview",
+  "questions": [
+    {
+      "question": "Explain the trade-offs between monolithic architecture and microservices architecture, and provide an example of when you would use each.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Write a function to find the first duplicate in an array of integers. The function should return the duplicate value, or null if no duplicates exist.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe the differences between RESTful APIs and GraphQL APIs, and discuss the advantages and disadvantages of each.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Implement a binary search algorithm to find an element in a sorted array, and analyze its time and space complexity.",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain the concept of dependency injection, and provide an example of how it can be used to improve the testability and maintainability of a software system.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o1do00031idgbo9fhbzhs",
+  "created_at": "2026-03-26T21:37:25.074691",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle a high volume of concurrent users, with a focus on database schema and caching mechanisms.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe the architecture of a real-time analytics system, including data ingestion, processing, and visualization components, and discuss tradeoffs between different design choices.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain how you would design a microservices-based system for a social media platform, including service discovery, communication protocols, and fault tolerance mechanisms.",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a content delivery network (CDN) that can efficiently distribute static assets across multiple geographic regions, with a focus on latency reduction and cache invalidation strategies.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Discuss the design tradeoffs between a monolithic architecture and a service-oriented architecture for a complex software system, including considerations for scalability, maintainability, and deployment flexibility.",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

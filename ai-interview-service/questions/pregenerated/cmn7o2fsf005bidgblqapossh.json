@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o2fsf005bidgblqapossh",
+  "created_at": "2026-03-26T21:38:13.722077",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle 10,000 concurrent users, with a focus on high availability and low latency. How would you approach the system architecture and what tradeoffs would you make?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "You are tasked with building a real-time analytics system that can process 100,000 events per second. Describe your approach to designing the system, including data ingestion, processing, and storage. What scalability considerations would you take into account?",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a microservices-based architecture for a social media platform, with a focus on service discovery, communication, and fault tolerance. How would you handle issues like consistency and availability across services?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Imagine you are building a cloud-based file storage system that needs to support 1 million users, with an average file size of 1GB. Describe your approach to designing the system, including data storage, retrieval, and scalability. What considerations would you take into account for data consistency and durability?",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "You are tasked with designing a caching layer for a high-traffic web application, with a focus on minimizing latency and maximizing hit rate. Describe your approach to designing the caching system, including cache invalidation, eviction policies, and scalability considerations.",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

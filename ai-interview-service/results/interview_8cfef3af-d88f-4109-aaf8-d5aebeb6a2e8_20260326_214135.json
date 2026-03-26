@@ -1,0 +1,76 @@
+{
+  "session_id": "8cfef3af-d88f-4109-aaf8-d5aebeb6a2e8",
+  "hireverse_interview_id": "cmn7o270q004fidgb9qmyl65j",
+  "candidate_info": {
+    "name": "Shashank Srivastava",
+    "email": "shashanksrivastava866@gmail.com",
+    "hireverse_interview_id": "cmn7o270q004fidgb9qmyl65j"
+  },
+  "position": "Software Developer ",
+  "start_time": "2026-03-26T21:40:03.840314",
+  "end_time": "2026-03-26T21:41:35.009082",
+  "total_questions": 5,
+  "questions_answered": 5,
+  "detailed_results": [
+    {
+      "question_id": 1,
+      "question": "Describe a system to implement load balancing and autoscaling for a web application, including the algorithms and metrics you would use to make scaling decisions",
+      "answer": "I don't know.",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "The candidate's response of 'I don't know' indicates a complete lack of understanding of the topic, failing to provide any basic correctness or relevant information regarding load balancing and autoscaling for a web application. This response does not meet the minimum requirements for the easy difficulty level.",
+      "passing_threshold": 65,
+      "timestamp": "2026-03-26T21:40:44.421194"
+    },
+    {
+      "question_id": 2,
+      "question": "Explain the tradeoffs between monolithic architecture and microservices architecture, and provide an example of when you would choose each",
+      "answer": "Pardon?",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "Answer too short or empty. No score awarded.",
+      "passing_threshold": 60,
+      "timestamp": "2026-03-26T21:40:55.758281"
+    },
+    {
+      "question_id": 3,
+      "question": "Design a real-time analytics system that can process 100,000 events per second, with a focus on data ingestion, processing, and storage",
+      "answer": "Pardon?",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "Answer too short or empty. No score awarded.",
+      "passing_threshold": 75,
+      "timestamp": "2026-03-26T21:41:08.606821"
+    },
+    {
+      "question_id": 4,
+      "question": "Design a caching layer for a social media platform, taking into account cache invalidation, consistency, and performance, with a focus on minimizing latency and maximizing hit ratio",
+      "answer": "Pardon.",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "Answer too short or empty. No score awarded.",
+      "passing_threshold": 80,
+      "timestamp": "2026-03-26T21:41:23.356563"
+    },
+    {
+      "question_id": 5,
+      "question": "Design a highly scalable e-commerce platform that can handle 10,000 concurrent users, with a focus on database schema and caching mechanisms",
+      "answer": "No.",
+      "difficulty": "easy",
+      "score": 0,
+      "feedback": "Answer too short or empty. No score awarded.",
+      "passing_threshold": 70,
+      "timestamp": "2026-03-26T21:41:35.009066"
+    }
+  ],
+  "final_results": {
+    "final_score": 0.0,
+    "pass_rate": 0.0,
+    "overall_status": "Needs Improvement",
+    "questions_answered": 5,
+    "questions_passed": 0,
+    "total_questions": 5,
+    "attention_score": 100.0
+  },
+  "status": "completed"
+}

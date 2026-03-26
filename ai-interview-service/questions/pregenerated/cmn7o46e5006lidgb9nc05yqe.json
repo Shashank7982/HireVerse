@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o46e5006lidgb9nc05yqe",
+  "created_at": "2026-03-26T21:39:34.828234",
+  "position": "Software Developer ",
+  "interview_type": "Technical Interview",
+  "questions": [
+    {
+      "question": "Explain the trade-offs between monolithic architecture and microservices architecture, and provide an example of when you would use each.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Write a function to find the first duplicate in an array of integers, and explain the time and space complexity of your solution.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe the differences between RESTful APIs and GraphQL APIs, and discuss the advantages and disadvantages of using each.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Implement a binary search algorithm to find an element in a sorted array, and explain how you would handle edge cases such as an empty array or a target element that is not present.",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Compare and contrast the following programming paradigms: object-oriented programming, functional programming, and imperative programming. Provide examples of when you would use each.",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

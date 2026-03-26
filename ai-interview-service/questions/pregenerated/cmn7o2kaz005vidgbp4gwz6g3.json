@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o2kaz005vidgbp4gwz6g3",
+  "created_at": "2026-03-26T21:38:19.248814",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle 10,000 concurrent users, with a focus on database schema and caching mechanisms.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a microservices architecture for a real-time analytics system, including service discovery, load balancing, and communication protocols.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain how you would optimize the performance of a cloud-based video streaming service, considering factors such as content delivery networks, encoding, and buffering.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a fault-tolerant and highly available system for processing large volumes of log data, including data ingestion, processing, and storage.",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a system for implementing a global content delivery network (CDN) with a focus on edge computing, caching, and traffic routing.",
+      "difficulty": "hard",
+      "passing_threshold": 80,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

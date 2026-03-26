@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o1esw0033idgbjzows26q",
+  "created_at": "2026-03-26T21:37:27.116811",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle a large volume of concurrent users, with a focus on high availability and performance. How would you architect the system, and what design tradeoffs would you consider?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a system to cache frequently accessed data in a distributed environment, ensuring data consistency and minimizing latency. What algorithms and data structures would you use, and how would you handle cache invalidation?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "You are tasked with building a real-time analytics platform that can process large volumes of streaming data. How would you design the system to handle high-throughput and low-latency requirements, and what technologies would you use to implement it?",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a microservices-based architecture for a social media platform, focusing on service discovery, communication, and fault tolerance. How would you ensure scalability, reliability, and maintainability in the system?",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain how you would implement a load balancing system to distribute traffic across multiple instances of a web application, ensuring efficient resource utilization and minimal downtime. What factors would you consider when selecting a load balancing algorithm?",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

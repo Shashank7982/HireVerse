@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o1t1u003ridgbps8qqo3z",
+  "created_at": "2026-03-26T21:37:46.025375",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle a high volume of concurrent users and transactions, with a focus on database schema and caching mechanisms.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "How would you architect a real-time analytics system to process and visualize large amounts of user interaction data, considering data ingestion, processing, and storage?",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a system design for a cloud-based file storage service that ensures data durability, availability, and security, with a focus on redundancy, replication, and access control.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a microservices-based architecture for a social media platform, with a focus on service discovery, communication, and fault tolerance, and discuss the tradeoffs between monolithic and microservices approaches.",
+      "difficulty": "hard",
+      "passing_threshold": 80,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain how you would design a content delivery network (CDN) to distribute static and dynamic content across multiple geographic regions, with a focus on caching, routing, and load balancing strategies.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

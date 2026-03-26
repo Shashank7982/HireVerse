@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o2e1j0053idgb5komr4zp",
+  "created_at": "2026-03-26T21:38:11.534374",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle a large volume of concurrent users, including the database schema, caching strategy, and load balancing approach.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "How would you architect a real-time analytics system to process and visualize large amounts of streaming data, considering factors such as data ingestion, processing, and storage?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a system design for a cloud-based file storage service, including the components, interactions, and tradeoffs involved in ensuring data consistency, availability, and durability.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a microservices-based architecture for a social media platform, including the service decomposition, communication protocols, and strategies for handling errors and inconsistencies.",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain how you would design a content delivery network (CDN) to distribute static assets across multiple geographic regions, including the caching strategy, routing mechanisms, and considerations for handling dynamic content.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

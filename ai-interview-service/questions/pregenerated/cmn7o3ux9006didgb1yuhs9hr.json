@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o3ux9006didgb1yuhs9hr",
+  "created_at": "2026-03-26T21:39:21.165181",
+  "position": "Software Developer ",
+  "interview_type": "Technical Interview",
+  "questions": [
+    {
+      "question": "Explain the difference between monolithic architecture and microservices architecture, and provide an example of when you would use each.",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Write a function to find the middle element of a singly linked list. The function should take the head of the list as input and return the value of the middle element.",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe the tradeoffs between using a relational database and a NoSQL database, and explain when you would choose to use each.",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Implement a binary search algorithm to find an element in a sorted array. The function should take the array and the target element as input and return the index of the target element if it exists, or -1 if it does not.",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain the concept of dependency injection and how it can be used to improve the testability and maintainability of software systems. Provide an example of how you would implement dependency injection in a real-world application.",
+      "difficulty": "hard",
+      "passing_threshold": 80,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

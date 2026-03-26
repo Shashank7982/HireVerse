@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o2cwr0051idgbovfekomj",
+  "created_at": "2026-03-26T21:38:09.811040",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle a large volume of concurrent users, with a focus on high availability and low latency. How would you approach load balancing, caching, and database schema design?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "You are tasked with building a real-time analytics system that can process millions of events per second. Describe your system architecture, including data ingestion, processing, and storage. What tradeoffs would you make to ensure scalability and fault tolerance?",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a microservices-based architecture for a social media platform, with a focus on service discovery, communication, and fault tolerance. How would you handle failures, and what strategies would you use to ensure consistent user experience?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Imagine you are building a cloud-based file storage system that needs to support millions of users, with a focus on data durability, security, and performance. Describe your system design, including data replication, encryption, and access control. What scalability challenges would you anticipate, and how would you address them?",
+      "difficulty": "hard",
+      "passing_threshold": 80,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a content delivery network (CDN) that can distribute high-volume video content across the globe, with a focus on low latency, high throughput, and efficient caching. What strategies would you use to optimize content delivery, and how would you handle edge cases such as network failures and cache misses?",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

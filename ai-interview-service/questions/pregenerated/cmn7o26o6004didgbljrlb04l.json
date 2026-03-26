@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7o26o6004didgbljrlb04l",
+  "created_at": "2026-03-26T21:38:01.546196",
+  "position": "Software Developer ",
+  "interview_type": "System Design Interview",
+  "questions": [
+    {
+      "question": "Design a scalable e-commerce platform that can handle 10,000 concurrent users, with a focus on high availability and low latency",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Explain the tradeoffs between monolithic architecture and microservices architecture, and provide an example of when to use each",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a system to cache frequently accessed data in a distributed database, and discuss the implications of cache invalidation and consistency",
+      "difficulty": "hard",
+      "passing_threshold": 75,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Design a real-time analytics system that can process 100,000 events per second, with a focus on data processing, storage, and visualization",
+      "difficulty": "hard",
+      "passing_threshold": 80,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Compare and contrast the use of relational databases versus NoSQL databases in a large-scale web application, and discuss the implications for data modeling and querying",
+      "difficulty": "medium",
+      "passing_threshold": 65,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}

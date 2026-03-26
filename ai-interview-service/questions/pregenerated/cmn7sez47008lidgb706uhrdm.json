@@ -1,0 +1,48 @@
+{
+  "interview_id": "cmn7sez47008lidgb706uhrdm",
+  "created_at": "2026-03-26T23:39:57.432357",
+  "position": "Software Developer ",
+  "interview_type": "Behavioral Interview",
+  "questions": [
+    {
+      "question": "Tell me about a time when you had to collaborate with a cross-functional team to resolve a complex technical issue. How did you handle it?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a situation where you had to explain a technical concept to a non-technical team member. How did you approach the explanation?",
+      "difficulty": "easy",
+      "passing_threshold": 50,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Can you recall a project where you had to work with a tight deadline and limited resources? How did you prioritize your tasks and manage your time?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Tell me about a time when you received feedback on your code that you disagreed with. How did you handle the situation and what was the outcome?",
+      "difficulty": "medium",
+      "passing_threshold": 60,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    },
+    {
+      "question": "Describe a situation where you identified a technical debt in a project and had to propose a solution to the team. How did you approach the proposal and what was the outcome?",
+      "difficulty": "hard",
+      "passing_threshold": 70,
+      "ans": "",
+      "score": "",
+      "feedback": ""
+    }
+  ]
+}
